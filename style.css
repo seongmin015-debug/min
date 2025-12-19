@@ -1,0 +1,487 @@
+@font-face {
+    font-family: 'BeaufortforLOL-Bold';
+    src: url('BeaufortforLOL-Bold.otf') format('opentype');
+}
+.a00 img {
+    position: relative;
+    width: 100%;
+    height: 1500px;
+    object-fit: cover; /* 비율 깨져도 이미지 꽉 채움 */
+    background-image: url(img/T1\ 로고9.png);  
+}
+.b00 img {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 500px;
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.c00 h1{
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 60px;
+    color: darkgoldenrod;
+    text-align: center;
+    -webkit-text-stroke: 2px white;
+}
+.c00 img {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 300px;
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */;
+    background-image: url(img/롤\ 플레이\ 버튼.png);
+}
+.a01 img {
+    position: relative;
+    width: 50%;
+    height: auto; 
+    transform: translateX(50%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.a02 img {
+  position: relative;
+  top: 100%;
+  left: 30%;
+  transform: translateX(50%);
+  transform: translateY(-270%);
+  width: 1200px;
+  height: 600px;     /* 비율 무시하고 강제로 변경 */
+  object-fit: cover; /* 비율 깨져도 이미지 꽉 채움 */
+}
+.a03 img {
+    position: relative;
+    top: 100%;
+    left: 30%;
+    transform: translateX(-50%);
+    transform: translateY(-163%);
+    width: 1200px;
+    height: 1000px;     /* 비율 무시하고 강제로 변경 */
+    object-fit: cover; /* 비율 깨져도 이미지 꽉 채움 */
+    opacity: 0.3;   /* 0 = 완전 투명, 1 = 불투명 */
+}
+.a03 .description-text {
+    position: absolute;
+    width: 300px;
+    height: 200px;
+    top: 45%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 60px;
+    color: darkgoldenrod;
+    text-align: center;             
+  -webkit-text-stroke: 2px white;  /* 외곽선 두께 + 색 */
+}
+.a03 .description-text-2 {
+    position: absolute;
+    width: 500px;
+    height: 100px;
+    top: 75%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 35px;
+    color: darkgoldenrod;
+    text-align: center;
+    -webkit-text-stroke: 2px white;
+}
+.b01 img {
+    position: relative;
+    width: 50%;
+    left: 25%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-55%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.b02 img {
+    position: relative;
+    width: 20%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-330%);
+    z-index: 10;
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.b03 img { 
+    position: relative;
+    width: 5%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(-50%);
+    transform: translateY(-3850%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.b04 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-197%);
+    width: 1200px;
+    height: 3000px;
+    opacity: 0.3;
+}
+.b04 .description-text {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    top: -2000%;
+    left: 53%;
+    transform: translateX(-30%);
+    transform: translateY(-4300%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 80px;
+    color: darkgoldenrod;
+    text-align: center;             
+  -webkit-text-stroke: 2px white;  /* 외곽선 두께 + 색 */
+}
+.b04 .description-text-2 {
+    position: relative;
+    width: 800px;
+    height: 100px;
+    top: -2200%;
+    left: 38%;
+    transform: translateX(-30%);
+    transform: translateY(-7600%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 53px;
+    color: darkgoldenrod;
+    text-align: center;
+    -webkit-text-stroke: 2px black;
+}
+.c01 img {
+    position: relative;
+    width: 50%;
+    left: 25%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-228%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.c02 img {
+    position: relative;
+    width: 20%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-715%);
+    z-index: 10;
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.c03 img { 
+    position: relative;
+    width: 5%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(-50%);
+    transform: translateY(-7200%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.c04 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-363%);
+    width: 1200px;
+    height: 3000px;
+    opacity: 0.3;
+}
+.c04 .description-text {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    top: -2000%;
+    left: 53%;
+    transform: translateX(-30%);
+    transform: translateY(-6800%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 80px;
+    color: darkgoldenrod;
+    text-align: center;             
+  -webkit-text-stroke: 2px white;  /* 외곽선 두께 + 색 */
+}
+.c04 .description-text-2 {
+    position: relative;
+    width: 800px;
+    height: 100px;
+    top: -2200%;
+    left: 38%;
+    transform: translateX(-30%);
+    transform: translateY(-12700%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 50px;
+    color: darkgoldenrod;
+    text-align: center;
+    -webkit-text-stroke: 2px black;
+}
+.d01 img {
+    position: relative;
+    width: 50%;
+    left: 25%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-403%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.d02 img {
+    position: relative;
+    width: 20%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-1105%);
+    z-index: 10;
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.d03 img { 
+    position: relative;
+    width: 5%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(-50%);
+    transform: translateY(-10570%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.d04 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-531%);
+    width: 1200px;
+    height: 3000px;
+    opacity: 0.3;
+}
+.d04 .description-text {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    top: -2000%;
+    left: 53%;
+    transform: translateX(-30%);
+    transform: translateY(-9300%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 80px;
+    color: darkgoldenrod;
+    text-align: center;             
+  -webkit-text-stroke: 2px white;  /* 외곽선 두께 + 색 */
+}
+.d04 .description-text-2 {
+    position: relative;
+    width: 800px;
+    height: 100px;
+    top: -2200%;
+    left: 38%;
+    transform: translateX(-30%);
+    transform: translateY(-17750%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 48px;
+    color: darkgoldenrod;
+    text-align: center;
+    -webkit-text-stroke: 2px black;
+}
+.e01 img {
+    position: relative;
+    width: 50%;
+    left: 25%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-580%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.e02 img {
+    position: relative;
+    width: 20%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-1435%);
+    z-index: 10;
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.e03 img { 
+    position: relative;
+    width: 5%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(-50%);
+    transform: translateY(-14010%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.e04 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-701.8%);
+    width: 1200px;
+    height: 3000px;
+    opacity: 0.3;
+}
+.e04 .description-text {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    top: -2000%;
+    left: 53%;
+    transform: translateX(-30%);
+    transform: translateY(-11880%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 70px;
+    color: darkgoldenrod;
+    text-align: center;             
+  -webkit-text-stroke: 2px white;  /* 외곽선 두께 + 색 */
+}
+.e04 .description-text-2 {
+    position: relative;
+    width: 800px;
+    height: 100px;
+    top: -2200%;
+    left: 38%;
+    transform: translateX(-30%);
+    transform: translateY(-22950%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 48px;
+    color: darkgoldenrod;
+    text-align: center;
+    -webkit-text-stroke: 2px black;
+}
+.f01 img {
+    position: relative;
+    width: 50%;
+    left: 25%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-761%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.f02 img {
+    position: relative;
+    width: 20%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-1823%);
+    z-index: 10;
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.f03 img { 
+    position: relative;
+    width: 5%;
+    left: 30%;
+    height: auto; 
+    transform: translateX(-50%);
+    transform: translateY(-17520%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.f04 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-876%);
+    width: 1200px;
+    height: 3000px;
+    opacity: 0.3;
+}
+.f04 .description-text {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    top: -2000%;
+    left: 53%;
+    transform: translateX(-30%);
+    transform: translateY(-14400%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 70px;
+    color: darkgoldenrod;
+    text-align: center;             
+  -webkit-text-stroke: 2px white;  /* 외곽선 두께 + 색 */
+}
+.f04 .description-text-2 {
+    position: relative;
+    width: 800px;
+    height: 100px;
+    top: -2200%;
+    left: 38%;
+    transform: translateX(-30%);
+    transform: translateY(-27900%);
+    font-family: 'BeaufortforLOL-Bold', sans-serif;
+    font-size: 48px;
+    color: darkgoldenrod;
+    text-align: center;
+    -webkit-text-stroke: 2px black;
+}
+.g01 img {
+    position: relative;
+    width: 50%;
+    left: 25%;
+    height: auto; 
+    transform: translateX(50%);
+    transform: translateY(-936%);
+    object-fit: contain; /* 비율 유지하며 이미지 맞춤 */
+}
+.g02 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-995%);
+    width: 1200px;
+    height: 3000px;
+    opacity: 0.3;
+}
+.g03 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-1125%);
+    width: 1200px;
+    height: 3000px;
+}
+.g03 .description-text-3 {
+    position: relative;
+    width: 1000px;
+    height: 1000px;
+    top: -1400%;
+    left: 32%;
+    transform: translateX(-30%);
+    transform: translateY(-3500%); 
+    font-family: 'BeaufortforLOL-Bold', sans-serif; 
+    font-size: 65px;
+    color: black;
+    text-align: center;                 
+  -webkit-text-stroke: 2px white;  /* 외곽선 두 께 + 색 */
+}
+.g04 img {
+    position: relative;
+    width: 50%;
+    left: 30%;
+    transform: translateY(-1225%);
+    width: 1200px;
+    height: 3000px;
+}
+.g04 .description-text-4 {
+    position: relative;
+    width: 1000px;
+    height: 1000px;
+    top: -1500%;
+    left: 32%;
+    transform: translateX(-30%);
+    transform: translateY(-3770%); 
+    font-family: 'BeaufortforLOL-Bold', sans-serif; 
+    font-size: 65px;
+    color: black;
+    text-align: center;                 
+  -webkit-text-stroke: 2px white;  /* 외곽선 두 께 + 색 */
+}
+img {
+  display: block;
+}
+body {
+  background: white;
+}
